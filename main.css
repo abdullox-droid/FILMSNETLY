@@ -1,0 +1,129 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    list-style: none;
+}
+
+header{
+    color: white;
+    background-image: url(./Rectangle\ 201.png);
+    width: 1166px;
+        padding: 30px 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    height: 455px;
+}
+.dad{
+    display: flex;
+    justify-content: space-between;
+
+}
+.bbb{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.bt1{
+    background: #6100C2;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.bt2{
+    background: linear-gradient(98.85deg, #FFFFFF 3.36%, rgba(255, 255, 255, 0) 238.16%);
+border: 1px solid;
+
+border-image-source: linear-gradient(326.15deg, #FFFFFF -9.41%, rgba(255, 255, 255, 0) 124.78%);
+color: #6100C2;
+backdrop-filter: blur(20px);
+padding: 10px 15px;
+border-radius: 5px;
+}
+.dad ul{
+    display: flex;
+    gap: 20px;
+}
+nav{
+    background: #21201E;
+     height: 100vh;
+     color: white;
+     position: fixed;
+     width: 285px;
+     left: 0;
+     box-shadow: 2px 0px 90px 0px #6100C266;
+         
+     top: 0;
+}
+nav li{
+    font-size: 16px;
+}
+.dddd {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 100vh;
+    padding: 20px;
+    gap: 20px;
+}
+.dddd h1{
+    font-size: 40px;
+    margin-bottom: 60px;
+}
+.dddd ul{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+body{
+    background-color: black;
+    max-width: 1166px;
+        background: #21201E;
+    margin-left: 19.5%;
+}
+.film{
+    display: flex;  flex-wrap: wrap;
+    padding: 30px;
+    justify-content: center;
+    gap: 40px;
+}
+.film .box{
+    width: 240px;
+    height: 301px;
+    background: linear-gradient(100.38deg, #FFFFFF 12.94%, rgba(255, 255, 255, 0) 159.1%);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.film img{
+    border-radius: 15px 15px 0px 0px;
+    width: 240px;
+    object-fit: cover;
+    height: 200px;
+}
+.film h3{
+    padding: 10px 20px;
+}
+.film p{
+     padding: 10px 20px;
+}
+
+.poss{
+    color: white;
+    padding: 10px 42px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: start;
+}
+.poss input{
+    width: 300px;
+    border-radius: 16px;
+    background: linear-gradient(100.38deg, #FFFFFF 9.52%, rgba(255, 255, 255, 0) 155.68%);
+    backdrop-filter: blur(20px);
+    padding: 10px;
+}
